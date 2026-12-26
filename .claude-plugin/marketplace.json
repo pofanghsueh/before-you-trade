@@ -1,0 +1,13 @@
+{
+  "name": "before-you-trade",
+  "description": "Checks the reason and the risk of a crypto trade before you make it",
+  "owner": {
+    "name": "before-you-trade contributors"
+  },
+  "plugins": [
+    {
+      "name": "before-you-trade",
+      "source": "./"
+    }
+  ]
+}

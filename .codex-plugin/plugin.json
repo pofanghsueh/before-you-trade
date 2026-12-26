@@ -1,0 +1,10 @@
+{
+  "name": "before-you-trade",
+  "version": "0.1.0",
+  "description": "Checks the reason and the risk of a crypto trade before you make it",
+  "author": {
+    "name": "before-you-trade contributors"
+  },
+  "license": "MIT",
+  "skills": "./skills/"
+}
